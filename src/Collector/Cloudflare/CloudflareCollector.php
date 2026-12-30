@@ -89,7 +89,7 @@ class CloudflareCollector implements CollectorInterface, BootableCollectorInterf
     /**
      * @param string $zone Zone name (example.com) or zone id
      * @param ClientInterface|null $httpClient Discovered when null. Configure a timeout on a client you pass: PSR-18 has no API for it.
-     * @param array<string, mixed> $options See the README
+     * @param array<string, mixed> $options Same keys as DEFAULT_OPTIONS
      * @param callable|null $clock Returns the current Unix time
      */
     public function __construct(string $apiToken, string $zone, ?ClientInterface $httpClient = null, array $options = [], ?callable $clock = null)

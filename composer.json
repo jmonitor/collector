@@ -1,6 +1,6 @@
 {
     "name": "jmonitor/collector",
-    "description": "PHP library for collecting server metrics (PHP, MySQL, Nginx, Apache, Redis, System…) and sending them to Jmonitor.io",
+    "description": "PHP library that reads the metrics of a server and its stack, used by jmonitor/jmonitor-bundle",
     "keywords": ["monitoring", "metrics", "collector", "mysql", "postgresql", "apache", "php", "redis", "nginx", "system"],
     "homepage": "https://jmonitor.io/",
     "type": "library",

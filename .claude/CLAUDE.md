@@ -1,8 +1,6 @@
 ## Context
 
-JMonitor is a web monitoring application designed to simplify the visualization of server and stack metrics (PHP, MySQL, Redis, Nginx, etc.). It provides clear dashboards with gauges and charts, making metrics easy to understand for both developers and non-experts. Its goal is to make performance analysis and issue detection fast and accessible.
-
-This project is the PHP library installed on your server via composer that gathers metrics from your environment (PHP, database, system, etc.). It periodically sends this data to JMonitor, enabling continuous monitoring and up-to-date dashboards.
+This PHP library reads the metrics of a server and its stack (system, PHP, web servers, databases, Redis, Cloudflare). It is a dependency of `jmonitor/jmonitor-bundle`, the Symfony monitoring bundle, and is not meant to be installed on its own: the README gives no installation nor usage guide.
 
 ## Instructions
 
